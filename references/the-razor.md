@@ -10,7 +10,7 @@ Small businesses get tangled when founders build for a 1,000-customer future bef
 
 ### 2. Cut Premature Automation
 - Do not build a custom webhook pipeline, automated print-API integration, or complex CRM for your first 5 orders.
-- **Default rule:** Collect payment (Stripe Payment Link, Polar, Shopify, or Etsy) and fulfill the first 5–10 orders **by hand**. You will learn every real edge case before writing a single line of glue code.
+- **Default rule:** Collect payment (Stripe Payment Link, Shopify, or Etsy) and fulfill the first 5–10 orders **by hand**. You will learn every real edge case before writing a single line of glue code.
 
 ### 3. Cut Half the Words
 - Take the hero headline and subheadline and cut 40% of the words.
@@ -25,3 +25,7 @@ Ask for every feature or section: *"If I delete this today, will a real buyer re
 Before spending a dollar on ads, inventory, or custom software, define the **two-hour Saturday test**:
 - What is the ugliest honest prototype (one printed proof, one PDF sample, one Stripe link, one table at a local market, five direct messages to people who actually have the problem) that tests whether anyone cares?
 - If nobody wants the simple version, a shinier version rarely saves it.
+
+### 6. Cut Unnecessary Subscriptions
+- Never pay a monthly SaaS fee for something your AI can build from scratch in ten seconds—QR codes, mockups, simple landing pages, print layouts, or copy templates.
+- **Default rule:** Tie your business only to boring, established companies for real-world jobs an agent cannot do alone (taking credit cards, hosting a domain, printing and shipping, or reaching buyers).
